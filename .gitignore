@@ -1,0 +1,17 @@
+# === デジタル供養 - 絶対にGitHubに上げないもの ===
+photos/
+data/
+cache/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.mp4
+*.mov
+memorial-data.json
+deceased.json
+photos-index.json
+*.local.json
+.DS_Store
+Thumbs.db
